@@ -1,9 +1,7 @@
 # VCR-Synthetic
 
-This repository contains the code and dataset information associated with the experiments reported in our ICPR paper:
-
-Revisiting Vehicle Color Recognition in Long-Tailed Surveillance Scenarios
-[pending link]
+This repository contains the code and dataset information associated with the experiments reported in our V3SC @ ICPR paper:
+* _Revisiting Vehicle Color Recognition in Long-Tailed Surveillance Scenarios_ [[arXiv]](https://arxiv.org/abs/2606.13625)
 
 The project investigates synthetic data generation for Vehicle Color Recognition (VCR) under long-tailed and surveillance-like conditions. This repository includes the experimental code used for training and evaluation, as well as instructions for requesting access to the datasets.
 
@@ -40,4 +38,23 @@ Licensing under construction.
 
 # Citation 
 
-To be added. 
+If you use our code or datasets in your research, please cite our paper:
+
+* V. Orrú, B. H. Foggiatto, G. E. Lima, D. Menotti, R. Laroca, “Revisiting Vehicle Color Recognition in Long-Tailed Surveillance Scenarios” in *International Conference on Pattern Recognition (ICPR) – V3SC Workshop*, pp. 1-15, Aug 2026. [[arXiv]](https://arxiv.org/abs/2606.13625)
+
+```bibtex
+@inproceedings{orru2026revisiting,
+  title = {Revisiting Vehicle Color Recognition in Long-Tailed Surveillance Scenarios},
+  author = {V. {Orrú} and B. {Foggiatto} and G. E. {Lima} and D. {Menotti} and R. {Laroca}},
+  year = {2026},
+  month = {Aug},
+  booktitle = {International Conference on Pattern Recognition (ICPR) -- V3SC Workshop},
+  pages = {1-15},
+  doi = {},
+  issn = {}
+}
+```
+
+## Related publications
+
+A list of all our papers on vehicle identification can be seen [here](https://scholar.google.com/scholar?hl=pt-BR&as_sdt=0%2C5&as_ylo=2018&q=allintitle%3A+plate+OR+license+OR+vehicle+author%3A%22Rayson+Laroca%22&btnG=).
